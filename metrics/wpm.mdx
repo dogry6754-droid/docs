@@ -11,7 +11,7 @@ WPM is the primary measure of typing speed — here's exactly how Typing Speed T
 Your WPM score is derived from two values: the number of words you typed correctly, and the actual number of seconds you spent typing. The calculation looks like this:
 
 ```
-WPM = (correctly_typed_words / typed_in_seconds) × 60
+WPM = (correctly_typed_words / elapsed_seconds) × 60
 ```
 
 **Correctly typed words** counts only the words you submitted with no errors — every character must match the target word exactly. **Actual typing time** is the number of seconds from your first keystroke to the moment the test ended, whether that was the timer running out or you finishing the word list.
@@ -22,7 +22,7 @@ Words you submitted with errors are excluded from the WPM numerator entirely. Th
 
 ## Actual vs Allocated Time
 
-The denominator in the formula is `typed_in_seconds` — the real elapsed time — not your configured session limit. If you finish the entire word list before the timer runs out, the test ends early and only counts the seconds you actually used. This means finishing the word list quickly rewards you with a higher WPM than if you had taken the full time to type the same words.
+The denominator in the formula is the real elapsed time — not your configured session limit. If you finish the entire word list before the timer runs out, the test ends early and only counts the seconds you actually used. This means finishing the word list quickly rewards you with a higher WPM than if you had taken the full time to type the same words.
 
 ## Example Calculation
 
