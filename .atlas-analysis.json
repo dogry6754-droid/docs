@@ -1,0 +1,54 @@
+{
+  "projectType": "frontend",
+  "projectName": "Typing Speed Test",
+  "projectDescription": "A browser-based typing speed test app that measures your WPM and accuracy by having you type a randomly generated word list within a configurable time limit.",
+  "theme": "almond",
+  "primaryColor": "#4A90D9",
+  "lightColor": "#EAF2FB",
+  "darkColor": "#1a1a2e",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Overview",
+        "pages": ["introduction", "quickstart"]
+      },
+      {
+        "group": "Using the App",
+        "pages": ["guide/settings", "guide/typing", "guide/results"]
+      },
+      {
+        "group": "Understanding Your Score",
+        "pages": ["metrics/wpm", "metrics/accuracy", "metrics/statistics"]
+      },
+      {
+        "group": "Help",
+        "pages": ["faq", "tips"]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Configurable typing time (1–9999 seconds)",
+    "Configurable word list length (10–9999 words)",
+    "Randomly generated English word lists",
+    "Real-time input validation with red highlight for typos",
+    "Countdown timer that starts on first keystroke",
+    "Automatic test completion on time expiry or word list exhaustion",
+    "WPM (Words Per Minute) calculation",
+    "Accuracy percentage calculation",
+    "Detailed end-screen statistics: total typed words, correctly typed words, key presses, backspace presses",
+    "Session context summary: available time vs. actual typing time, word pool vs. typed count"
+  ],
+  "publicApiSurface": [
+    "Settings: Typing time (number_of_seconds, default 60)",
+    "Settings: Number of words (number_of_words, default 120)",
+    "Action: Start typing! button",
+    "Action: Take me to results! link",
+    "Action: Take me back to settings! link",
+    "Metric: WPM = correctly_typed_words / typed_in * 60",
+    "Metric: Accuracy = correctly_typed_words / typed_words * 100",
+    "Metric: Total typed words",
+    "Metric: Correctly typed words",
+    "Metric: Key presses",
+    "Metric: Backspace presses"
+  ]
+}

@@ -1,0 +1,48 @@
+---
+title: "Words Per Minute (WPM): How Your Typing Speed Is Calculated"
+sidebarTitle: "WPM"
+description: "Understand how Typing Speed Test calculates your WPM score using correctly typed words and your actual typing time — not the full session duration."
+---
+
+WPM is the primary measure of typing speed — here's exactly how Typing Speed Test calculates it.
+
+## The Formula
+
+Your WPM score is derived from two values: the number of words you typed correctly, and the actual number of seconds you spent typing. The calculation looks like this:
+
+```
+WPM = (correctly_typed_words / typed_in_seconds) × 60
+```
+
+**Correctly typed words** counts only the words you submitted with no errors — every character must match the target word exactly. **Actual typing time** is the number of seconds from your first keystroke to the moment the test ended, whether that was the timer running out or you finishing the word list.
+
+## Why Correctly Typed Words?
+
+Words you submitted with errors are excluded from the WPM numerator entirely. This ensures your score reflects genuinely useful output — words you would have produced in a real typing task. If you type fast but submit incorrect words, those words don't contribute to your WPM. The result is a score that balances both speed and quality: typing carelessly fast will actively lower your WPM, not just your accuracy.
+
+## Actual vs Allocated Time
+
+The denominator in the formula is `typed_in_seconds` — the real elapsed time — not your configured session limit. If you finish the entire word list before the timer runs out, the test ends early and only counts the seconds you actually used. This means finishing the word list quickly rewards you with a higher WPM than if you had taken the full time to type the same words.
+
+## Example Calculation
+
+Here's a concrete example using a 60-second session:
+
+| Detail | Value |
+|---|---|
+| Configured session length | 60 seconds |
+| Total words typed | 65 words |
+| Correctly typed words | 60 words |
+| Actual time elapsed | 58 seconds |
+
+Applying the formula:
+
+```
+WPM = (60 / 58) × 60 ≈ 62 WPM
+```
+
+Even though the session was set to 60 seconds, only the 58 seconds you actively typed are counted — and only the 60 correctly typed words go into the numerator.
+
+<Note>
+  The timer doesn't start until your first keystroke, so any time you spend reading the instructions or positioning your hands doesn't count against you.
+</Note>

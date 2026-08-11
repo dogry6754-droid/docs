@@ -1,0 +1,39 @@
+---
+title: "Full Statistics Breakdown: Every Metric on the End Screen"
+sidebarTitle: "Statistics"
+description: "A complete reference for all metrics shown on the Typing Speed Test end screen, including key presses, backspaces, word counts, and session timing data."
+---
+
+The end screen shows six performance metrics plus two session context lines — here's what each one means and how you can use them together to understand your performance.
+
+## Performance Metrics
+
+These six values are calculated from everything that happened during your session, from your first keystroke to the final word.
+
+| Metric | Description |
+|---|---|
+| **WPM** | `(correctly_typed_words / typed_in_seconds) × 60`, rounded to the nearest whole number |
+| **Accuracy** | `(correctly_typed_words / total_typed_words) × 100`, displayed as a percentage |
+| **Total typed words** | All words you attempted during the session — both correct and incorrect submissions |
+| **Correctly typed words** | Words where your submission exactly matched the target word, character for character |
+| **Key presses** | The total number of keyboard events recorded during your session, including every letter, space, and backspace |
+| **Backspace presses** | The number of times you pressed the Backspace key — a direct count of in-progress corrections |
+
+## Session Context Lines
+
+Below the metrics, two summary lines give you the broader context for your session:
+
+- **"You had X words to type, and you typed Y words"** — X is the size of the word pool you configured before starting, and Y is how many words you actually reached. If Y is less than X, you ran out of time before finishing the list.
+- **"You had X seconds for typing, and you typed it in Y seconds"** — X is your configured time limit, and Y is the actual elapsed time from your first keystroke to when the session ended. If Y is less than X, you finished the entire word list before the timer ran out.
+
+## Using Stats to Improve
+
+Looking at your metrics together reveals patterns that aren't obvious from WPM and accuracy alone:
+
+- **High backspace count combined with lower accuracy** suggests you're over-correcting — making corrections mid-word but still submitting errors. Try committing to words more deliberately instead of repeatedly backspacing and retyping.
+- **High key presses relative to correctly typed words** indicates a lot of wasted keystrokes, whether from corrections, retyping, or hesitation. A tighter ratio means more of your effort is translating into useful output.
+- **Typed-in time much less than your configured limit** means you finished the word list early. If that's happening regularly, increase your word count in settings so the timer becomes the limiting factor again — that gives you more data and a more meaningful WPM reading.
+
+<Note>
+  All stats reset when you click "Take me back to settings!" and begin a new session. If you want to record your results, note them down or take a screenshot before navigating away.
+</Note>

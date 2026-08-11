@@ -1,0 +1,39 @@
+---
+title: "Configure Your Typing Test: Time and Word Count Settings"
+sidebarTitle: "Settings"
+description: "Learn how to configure Typing Speed Test before you start: set the session duration in seconds and choose how many words appear in your word list."
+---
+
+Before starting a test, the Settings section lets you tailor the session to your goals. You can control how long the test runs and how large the word list is — so whether you want a quick warmup or a long endurance session, you're in full control from the start.
+
+## Typing Time
+
+The **Typing time** field sets how many seconds your test will last. The countdown doesn't begin until you type your first character, so you can take your time reading the word list before committing.
+
+<ParamField query="Typing time (in seconds)" type="number" default={60}>
+  How long the test runs, in seconds. The countdown starts on your first keystroke. Accepted range is **1–9999**.
+</ParamField>
+
+Common choices to consider:
+
+| Duration | Use case |
+|----------|----------|
+| 30s | Quick warmup or finger stretch |
+| 60s | Standard benchmark test |
+| 120s | Endurance and consistency training |
+
+## Number of Words
+
+The **Number of words** field controls how many words appear in the word list during your session. If you finish all of the words before the timer runs out, the test ends early — so set this high enough that the clock, not word exhaustion, determines when you stop.
+
+<ParamField query="Number of words" type="number" default={120}>
+  How many words appear in the word list. If you finish all words before time is up, the test ends early. Accepted range is **10–9999**.
+</ParamField>
+
+## Starting the Test
+
+Once you've set your preferred time and word count, click **Start typing!** to save your settings and jump straight to the Typing section. Your configuration takes effect immediately — there's no additional confirmation step.
+
+<Tip>
+  If you want the test to always end on time rather than on word exhaustion, increase the word count significantly beyond what you expect to finish in your chosen time limit. For example, at 60 seconds a fast typist might get through 80–100 words, so setting the count to 200 or more ensures the timer always wins.
+</Tip>
